@@ -8,7 +8,7 @@ Once you have installed the template and created your project as described in
 
 ### Step 1: Obtain certificates
 
-As described in Architecture.md, certificates are required for Nginx to start
+As described in [Architecture.md](Architecture.md), certificates are required for Nginx to start
 while Certbot requires Nginx running to obtain these. A classical deadlock. We
 obtain the initial certificates by issuing
 
