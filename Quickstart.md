@@ -32,3 +32,6 @@ simply invoking
 ```
 docker-compose -f docker-compose.development.yml up -d
 ```
+
+Alternatively the build targets `make dev` and `make prod` can be used. See 
+`src/makefile` for details.
