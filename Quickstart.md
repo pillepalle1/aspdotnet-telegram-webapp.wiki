@@ -4,7 +4,7 @@
 ### Step 0: Preparation
 
 Once you have installed the template and created your project as described in
-[Template.md](Template.md), configure the project properly by editing the file `.env`.
+[Template.md](Template.md), configure the project **properly by editing the file `.env`**.
 
 ### Step 1: Obtain certificates
 
