@@ -17,8 +17,8 @@ docker-compose -f docker-compose.init.yml up
 ```
 
 and observerving the output to check for any mistakes. For letsencrypt to issue
-the certificates, the project must be running on the server it is going to be
-deployed on.
+the certificates, the project **must be running on the server it is going to be
+deployed on**.
 
 Once the certificates have been obtained, terminate the setup by pressing CTRL+C
 and verify by confirming that the folder `.vol/letsencrypt` contains the desired
@@ -35,3 +35,8 @@ docker-compose -f docker-compose.development.yml up -d
 
 Alternatively the build targets `make dev` and `make prod` can be used. See 
 `src/makefile` for details.
+
+```
+make dev
+docker-compose up -d
+```
